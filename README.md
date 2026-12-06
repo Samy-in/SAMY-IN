@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Samy-in/Samy-in/main/assets/banner.gif" width="100%" alt="Pixel art banner: SAMYAK DANDGE, Backend and AI Engineer" />
+<img src="https://raw.githubusercontent.com/Samy-in/Samy-in/main/Samy-in%202/assets/banner.gif" width="100%" alt="Pixel art banner: SAMYAK DANDGE, Backend and AI Engineer" />
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=2600&pause=900&color=FF2BD6&center=true&vCenter=true&width=720&lines=%3E+building+multi-agent+LLM+systems;%3E+real-time+observability+%2B+anomaly+detection;%3E+satellite+ML+%E2%86%92+mineral+deposits;%3E+event-driven+backends+that+don't+break" alt="Typing animation" /></a>
 
@@ -17,7 +17,7 @@
 <table>
 <tr>
 <td width="34%" align="center" valign="middle">
-<img src="https://raw.githubusercontent.com/Samy-in/Samy-in/main/assets/avatar.gif" width="200" alt="Pixel art avatar of Samyak" />
+<img src="https://raw.githubusercontent.com/Samy-in/Samy-in/main/Samy-in%202/assets/avatar.gif" width="200" alt="Pixel art avatar of Samyak" />
 </td>
 <td width="66%" valign="middle">
 
@@ -45,19 +45,19 @@ TROPHIES   🏆 Periscope Healthcare Hackathon 2025
 <table>
 <tr>
 <td width="33%" align="center" valign="top">
-<img src="https://raw.githubusercontent.com/Samy-in/Samy-in/main/assets/weltrix.gif" width="144" alt="Pixel monitor showing a metric spike and alert" /><br/>
+<img src="https://raw.githubusercontent.com/Samy-in/Samy-in/main/Samy-in%202/assets/weltrix.gif" width="144" alt="Pixel monitor showing a metric spike and alert" /><br/>
 <a href="https://github.com/Samy-in/Weltrix-AI"><b>Weltrix AI</b></a><br/>
 <sub>Real-time DevOps observability. 3-model anomaly ensemble, 2s metric resolution, sub-second alerts.</sub><br/>
 <sub><code>FastAPI</code> <code>Prometheus</code> <code>Grafana</code> <code>scikit-learn</code></sub>
 </td>
 <td width="33%" align="center" valign="top">
-<img src="https://raw.githubusercontent.com/Samy-in/Samy-in/main/assets/negotiara.gif" width="192" alt="Two pixel robots trading offers until a deal" /><br/>
+<img src="https://raw.githubusercontent.com/Samy-in/Samy-in/main/Samy-in%202/assets/negotiara.gif" width="192" alt="Two pixel robots trading offers until a deal" /><br/>
 <a href="https://github.com/aad1tyaaaaa/Negotiara-main"><b>Negotiara AI</b></a><br/>
 <sub>Multi-agent LLMs negotiating freight rates. BATNA-aware strategy, RAG over past contracts.</sub><br/>
 <sub><code>LangGraph</code> <code>FAISS</code> <code>Redis</code> <code>PostgreSQL</code></sub>
 </td>
 <td width="33%" align="center" valign="top">
-<img src="https://raw.githubusercontent.com/Samy-in/Samy-in/main/assets/terraq.gif" width="144" alt="Pixel satellite scanning a planet for deposits" /><br/>
+<img src="https://raw.githubusercontent.com/Samy-in/Samy-in/main/Samy-in%202/assets/terraq.gif" width="144" alt="Pixel satellite scanning a planet for deposits" /><br/>
 <b>Terraq</b><br/>
 <sub>Satellite prospecting engine on Sentinel-2. ROC-AUC 0.82 vs USGS ground truth, 12.5× faster analysis.</sub><br/>
 <sub><code>PyTorch</code> <code>PennyLane</code> <code>STAC</code> <code>Next.js</code></sub>
