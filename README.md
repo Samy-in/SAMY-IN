@@ -74,8 +74,11 @@ TROPHIES   🏆 Periscope Healthcare Hackathon 2025
 ### 📊 Scoreboard
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Samy-in&show_icons=true&theme=radical&hide_border=true&count_private=true" height="165" alt="GitHub stats" />
-  <img src="https://streak-stats.demolab.com?user=Samy-in&theme=radical&hide_border=true" height="165" alt="GitHub streak" />
+  <img src="https://raw.githubusercontent.com/Samy-in/Samy-in/main/profile-summary-card-output/radical/3-stats.svg" height="170" alt="GitHub stats" />
+  <img src="https://raw.githubusercontent.com/Samy-in/Samy-in/main/profile-summary-card-output/radical/2-most-commit-language.svg" height="170" alt="Most committed languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Samy-in&theme=radical&hide_border=true" height="170" alt="GitHub streak" />
 </p>
 
 ### 🐍 Contribution trail
