@@ -49,17 +49,37 @@ B.Tech ECS at SAKEC, Mumbai.
 </tr>
 </table>
 
-### Tools I use daily
+### Tech arsenal
+
+<table align="center">
+<tr>
+<td align="right" width="150"><b>Languages</b></td>
+<td><img src="https://skillicons.dev/icons?theme=dark&i=py,go,ts,js,bash" height="40" alt="Languages: py, go, ts, js, bash" /></td>
+</tr>
+<tr>
+<td align="right" width="150"><b>AI / ML</b></td>
+<td><img src="https://skillicons.dev/icons?theme=dark&i=pytorch,tensorflow,sklearn,opencv" height="40" alt="AI / ML: pytorch, tensorflow, sklearn, opencv" /><br/><img src="https://img.shields.io/badge/LangGraph-0A0416?style=for-the-badge&logo=langchain&logoColor=FF2BD6&labelColor=0A0416" height="28" alt="LangGraph" /> <img src="https://img.shields.io/badge/Hugging%20Face-0A0416?style=for-the-badge&logo=huggingface&logoColor=F9F871&labelColor=0A0416" height="28" alt="Hugging Face" /> <img src="https://img.shields.io/badge/FAISS-0A0416?style=for-the-badge&logoColor=00F0FF&labelColor=0A0416" height="28" alt="FAISS" /> <img src="https://img.shields.io/badge/PennyLane-0A0416?style=for-the-badge&logoColor=9D4EDD&labelColor=0A0416" height="28" alt="PennyLane" /></td>
+</tr>
+<tr>
+<td align="right" width="150"><b>Backend &amp; Data</b></td>
+<td><img src="https://skillicons.dev/icons?theme=dark&i=fastapi,flask,nodejs,postgres,redis,mongodb,kafka" height="40" alt="Backend &amp; Data: fastapi, flask, nodejs, postgres, redis, mongodb, kafka" /></td>
+</tr>
+<tr>
+<td align="right" width="150"><b>Cloud &amp; DevOps</b></td>
+<td><img src="https://skillicons.dev/icons?theme=dark&i=docker,kubernetes,terraform,githubactions,aws,gcp,nginx,linux" height="40" alt="Cloud &amp; DevOps: docker, kubernetes, terraform, githubactions, aws, gcp, nginx, linux" /></td>
+</tr>
+<tr>
+<td align="right" width="150"><b>Observability</b></td>
+<td><img src="https://skillicons.dev/icons?theme=dark&i=prometheus,grafana" height="40" alt="Observability: prometheus, grafana" /></td>
+</tr>
+<tr>
+<td align="right" width="150"><b>Frontend</b></td>
+<td><img src="https://skillicons.dev/icons?theme=dark&i=react,nextjs,tailwind" height="40" alt="Frontend: react, nextjs, tailwind" /></td>
+</tr>
+</table>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,fastapi,docker,prometheus,grafana,redis,postgres,nextjs,linux&perline=10" alt="Python, PyTorch, FastAPI, Docker, Prometheus, Grafana, Redis, PostgreSQL, Next.js, Linux" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Samy-in/Samy-in/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/Samy-in/Samy-in/output/github-snake.svg" alt="Snake eating my contribution graph" />
-  </picture>
+  <img src="https://raw.githubusercontent.com/Samy-in/Samy-in/main/Samy-in%202/assets/skill_invaders.gif" width="100%" alt="Skill Invaders: a pixel ship shoots bugs that reveal my tech stack" />
 </p>
 
 <p align="center"><sub>Pixel art and animations generated in code · ▶ PRESS START TO COLLABORATE</sub></p>
