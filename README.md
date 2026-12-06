@@ -73,7 +73,7 @@ B.Tech ECS at SAKEC, Mumbai.
 ### Latest activity
 
 <!--ACTIVITY:START-->
-<sub>Loading… this section fills in automatically on the next daily run.</sub>
+<sub>No public activity in the last 90 days.</sub>
 <!--ACTIVITY:END-->
 
 <br/>
