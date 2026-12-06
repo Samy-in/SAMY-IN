@@ -11,6 +11,7 @@ import urllib.request
 USER = os.environ.get("USERNAME", "Samy-in")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 OUT = os.environ.get("OUT_DIR", "stats")
+SKIP_LANGS = {"Jupyter Notebook"}  # notebooks are huge and swamp the chart
 
 BG, PANEL, PINK, CYAN, PURPLE, YELLOW, WHITE, DIM = (
     "#0a0416", "#140a28", "#ff2bd6", "#00f0ff", "#9d4edd", "#f9f871", "#f0ebff", "#7a5aa8")
@@ -45,6 +46,8 @@ def collect():
     for r in repos:
         try:
             for name, size in api(r["languages_url"]).items():
+                if name in SKIP_LANGS:
+                    continue
                 langs[name] = langs.get(name, 0) + size
         except Exception:
             pass
