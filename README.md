@@ -49,6 +49,12 @@ B.Tech ECS at SAKEC, Mumbai.
 </tr>
 </table>
 
+### Open source contributions
+
+<!--OSS:START-->
+<p align="center"><sub>Loading… this section fills in automatically on the next daily run.</sub></p>
+<!--OSS:END-->
+
 ### Tech arsenal
 
 <table align="center">
