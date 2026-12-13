@@ -73,7 +73,7 @@ B.Tech ECS at SAKEC, Mumbai.
 ### Latest activity
 
 <!--ACTIVITY:START-->
-<sub>No public activity in the last 90 days.</sub>
+- ⚡ Pushed new work to [Samy-in/Portfolio_web](https://github.com/Samy-in/Portfolio_web) <sub>· yesterday</sub>
 <!--ACTIVITY:END-->
 
 <br/>
