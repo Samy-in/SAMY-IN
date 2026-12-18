@@ -73,8 +73,10 @@ B.Tech ECS at SAKEC, Mumbai.
 ### Latest activity
 
 <!--ACTIVITY:START-->
-- ⚡ Pushed new work to [Samy-in/expo](https://github.com/Samy-in/expo) <sub>· today</sub>
-- ⚡ Pushed new work to [Samy-in/Portfolio_web](https://github.com/Samy-in/Portfolio_web) <sub>· 4 days ago</sub>
+- 🔀 Opened [pull request](https://github.com/aad1tyaaaaa/Negotiara-main) in [aad1tyaaaaa/Negotiara-main](https://github.com/aad1tyaaaaa/Negotiara-main) <sub>· today</sub>
+- ⚡ Pushed new work to [Samy-in/opentelemetry-python-contrib](https://github.com/Samy-in/opentelemetry-python-contrib) <sub>· yesterday</sub>
+- ⚡ Pushed new work to [Samy-in/expo](https://github.com/Samy-in/expo) <sub>· yesterday</sub>
+- ⚡ Pushed new work to [Samy-in/Portfolio_web](https://github.com/Samy-in/Portfolio_web) <sub>· 5 days ago</sub>
 <!--ACTIVITY:END-->
 
 <br/>
