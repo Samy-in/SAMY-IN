@@ -73,10 +73,12 @@ B.Tech ECS at SAKEC, Mumbai.
 ### Latest activity
 
 <!--ACTIVITY:START-->
-- ⚡ Pushed new work to [Samy-in/Portfolio_web](https://github.com/Samy-in/Portfolio_web) <sub>· 8 days ago</sub>
-- 🔀 Opened [pull request](https://github.com/aad1tyaaaaa/Negotiara-main) in [aad1tyaaaaa/Negotiara-main](https://github.com/aad1tyaaaaa/Negotiara-main) <sub>· 8 days ago</sub>
-- ⚡ Pushed new work to [Samy-in/opentelemetry-python-contrib](https://github.com/Samy-in/opentelemetry-python-contrib) <sub>· 9 days ago</sub>
-- ⚡ Pushed new work to [Samy-in/expo](https://github.com/Samy-in/expo) <sub>· 9 days ago</sub>
+- ⚡ Pushed new work to [Samy-in/react-native-safe-area-context](https://github.com/Samy-in/react-native-safe-area-context) <sub>· today</sub>
+- ⚡ Pushed new work to [Samy-in/Portfolio_web](https://github.com/Samy-in/Portfolio_web) <sub>· today</sub>
+- 🔀 Opened [pull request](https://github.com/pandas-dev/pandas) in [pandas-dev/pandas](https://github.com/pandas-dev/pandas) <sub>· today</sub>
+- 🔀 Opened [pull request](https://github.com/redis/redis-py) in [redis/redis-py](https://github.com/redis/redis-py) <sub>· today</sub>
+- 🔀 Opened [pull request](https://github.com/langchain-ai/langchain) in [langchain-ai/langchain](https://github.com/langchain-ai/langchain) <sub>· today</sub>
+- 🔀 Opened [pull request](https://github.com/appandflow/react-native-safe-area-context) in [appandflow/react-native-safe-area-context](https://github.com/appandflow/react-native-safe-area-context) <sub>· today</sub>
 <!--ACTIVITY:END-->
 
 <br/>
