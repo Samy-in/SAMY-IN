@@ -13,7 +13,7 @@
 
 **I build backend systems and AI agents that keep working under real load.**
 
-SDE Intern at **Periscope Technologies**, working on the event pipeline behind Vivotal, a healthcare monitoring platform (+40% throughput, −35% latency).
+Previously SDE Intern at **Periscope Technologies** — built the event pipeline behind Vivotal, a healthcare monitoring platform (+40% throughput, −35% latency).
 B.Tech ECS at SAKEC, Mumbai.
 
 🎯 **Open to** backend, AI infrastructure and DevOps roles and internships.
@@ -36,8 +36,8 @@ B.Tech ECS at SAKEC, Mumbai.
 <td width="33%" align="center" valign="top">
 <img src="https://raw.githubusercontent.com/Samy-in/Samy-in/main/Samy-in%202/assets/weltrix.gif" width="144" alt="Pixel monitor showing a metric spike and alert" /><br/>
 <a href="https://github.com/Samy-in/Weltrix-AI"><b>Weltrix AI</b></a><br/>
-<sub>Real-time DevOps observability: 3-model anomaly detection ensemble, 2s metric resolution, sub-second alerts.</sub><br/>
-<sub><code>FastAPI</code> <code>Prometheus</code> <code>Grafana</code> <code>scikit-learn</code></sub>
+<sub>Self-healing infrastructure engine: 4-model anomaly ensemble, predictive scaling across worker pools or Kubernetes Deployments, and an eval harness that measures detection against ground truth.</sub><br/>
+<sub><code>FastAPI</code> <code>Kubernetes</code> <code>Prometheus</code> <code>scikit-learn</code></sub>
 </td>
 <td width="33%" align="center" valign="top">
 <img src="https://raw.githubusercontent.com/Samy-in/Samy-in/main/Samy-in%202/assets/negotiara.gif" width="192" alt="Two pixel robots trading offers until a deal" /><br/>
