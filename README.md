@@ -62,20 +62,20 @@ B.Tech ECS at SAKEC, Mumbai.
 ### Open source contributions
 
 <!--OSS:START-->
-<p align="center"><b>1</b> merged · <b>6</b> in review · <b>9</b> projects · <b>+9,168 / −642</b> lines · <b>368,319★</b> combined reach</p>
+<p align="center"><b>1</b> merged · <b>6</b> in review · <b>9</b> projects · <b>+9,168 / −642</b> lines · <b>368,377★</b> combined reach</p>
 
 | Project | ★ | My PRs | Lines | Latest contribution |
 |---|---:|---|---:|---|
-| [axios/axios](https://github.com/axios/axios) | 109,626 | ✅ 1 merged | +134 / −0 | [added example for improved network error handling (with Wrap](https://github.com/axios/axios/pull/7171) <sub>2025-10-22</sub> |
-| [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | 151,321 | — | +19 / −3 | [fix(core): guard empty callbacks list in BaseLLM.agenerate](https://github.com/langchain-ai/langchain/pull/42660) <sub>2026-12-26</sub> |
-| [pandas-dev/pandas](https://github.com/pandas-dev/pandas) | 51,004 | 🟡 1 open | +22 / −2 | [DOC: fix unsubstituted %(klass)s in Series/Index.transpose d](https://github.com/pandas-dev/pandas/pull/73244) <sub>2026-12-26</sub> |
+| [axios/axios](https://github.com/axios/axios) | 109,629 | ✅ 1 merged | +134 / −0 | [added example for improved network error handling (with Wrap](https://github.com/axios/axios/pull/7171) <sub>2025-10-22</sub> |
+| [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | 151,348 | — | +19 / −3 | [fix(core): guard empty callbacks list in BaseLLM.agenerate](https://github.com/langchain-ai/langchain/pull/42660) <sub>2026-12-26</sub> |
+| [pandas-dev/pandas](https://github.com/pandas-dev/pandas) | 51,019 | 🟡 1 open | +22 / −2 | [DOC: fix unsubstituted %(klass)s in Series/Index.transpose d](https://github.com/pandas-dev/pandas/pull/73244) <sub>2026-12-26</sub> |
 | [knex/knex](https://github.com/knex/knex) | 20,324 | — | +1 / −1 | [fix(types): publish knex.d.mts](https://github.com/knex/knex/pull/6651) <sub>2026-12-26</sub> |
-| [redis/redis-py](https://github.com/redis/redis-py) | 13,686 | 🟡 1 open | +46 / −0 | [Export the remaining exceptions from redis.asyncio](https://github.com/redis/redis-py/pull/4851) <sub>2026-12-26</sub> |
-| [tweepy/tweepy](https://github.com/tweepy/tweepy) | 11,185 | 🟡 1 open | +7 / −1 | [Add community_id parameter to AsyncClient.create_tweet](https://github.com/tweepy/tweepy/pull/2250) <sub>2026-12-26</sub> |
-| [ed-donner/llm_engineering](https://github.com/ed-donner/llm_engineering) | 8,397 | — | +7,840 / −87 | [Add Batman Criminal Intelligence Summarizer](https://github.com/ed-donner/llm_engineering/pull/1129) <sub>2025-12-31</sub> |
+| [redis/redis-py](https://github.com/redis/redis-py) | 13,689 | 🟡 1 open | +46 / −0 | [Export the remaining exceptions from redis.asyncio](https://github.com/redis/redis-py/pull/4851) <sub>2026-12-26</sub> |
+| [tweepy/tweepy](https://github.com/tweepy/tweepy) | 11,186 | 🟡 1 open | +7 / −1 | [Add community_id parameter to AsyncClient.create_tweet](https://github.com/tweepy/tweepy/pull/2250) <sub>2026-12-26</sub> |
+| [ed-donner/llm_engineering](https://github.com/ed-donner/llm_engineering) | 8,406 | — | +7,840 / −87 | [Add Batman Criminal Intelligence Summarizer](https://github.com/ed-donner/llm_engineering/pull/1129) <sub>2025-12-31</sub> |
 | [appandflow/react-native-safe-area-context](https://github.com/appandflow/react-native-safe-area-context) | 2,776 | 🟡 2 open | +114 / −9 | [fix(ios): include window controls in corner-adapted insets o](https://github.com/appandflow/react-native-safe-area-context/pull/825) <sub>2026-12-27</sub> |
 
-<p align="center"><sub>Auto-updated daily by a GitHub Action · last run 29 Dec 2026 · languages touched: JavaScript, Jupyter Notebook, Python, TypeScript</sub></p>
+<p align="center"><sub>Auto-updated daily by a GitHub Action · last run 30 Dec 2026 · languages touched: JavaScript, Jupyter Notebook, Python, TypeScript</sub></p>
 <!--OSS:END-->
 
 
@@ -87,11 +87,11 @@ B.Tech ECS at SAKEC, Mumbai.
 
 <!--ACTIVITY:START-->
 - ⚡ Pushed new work to [Samy-in/Weltrix-AI](https://github.com/Samy-in/Weltrix-AI) <sub>· today</sub>
+- ⚡ Pushed new work to [Samy-in/pandas](https://github.com/Samy-in/pandas) <sub>· today</sub>
 - ⚡ Pushed new work to [Samy-in/react-native-safe-area-context](https://github.com/Samy-in/react-native-safe-area-context) <sub>· 3 days ago</sub>
 - 🔀 Opened [pull request](https://github.com/appandflow/react-native-safe-area-context) in [appandflow/react-native-safe-area-context](https://github.com/appandflow/react-native-safe-area-context) <sub>· 2 days ago</sub>
 - ⚡ Pushed new work to [Samy-in/Portfolio_web](https://github.com/Samy-in/Portfolio_web) <sub>· 3 days ago</sub>
 - 🔀 Opened [pull request](https://github.com/pandas-dev/pandas) in [pandas-dev/pandas](https://github.com/pandas-dev/pandas) <sub>· 3 days ago</sub>
-- 🔀 Opened [pull request](https://github.com/redis/redis-py) in [redis/redis-py](https://github.com/redis/redis-py) <sub>· 3 days ago</sub>
 <!--ACTIVITY:END-->
 
 <br/>
