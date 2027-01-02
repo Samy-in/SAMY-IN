@@ -1,8 +1,7 @@
 """Auto-update the 'Open source contributions' section of the profile README.
 
-Finds every pull request the user opened in repositories they don't own,
-looks up each repo's stars and each PR's size, and rewrites the README
-between these two markers:
+Finds every open or merged pull request the user opened in repositories they
+don't own, looks up each repo's stars, and rewrites the README between:
 
     <!--OSS:START-->
     <!--OSS:END-->
@@ -15,14 +14,13 @@ import os
 import re
 import urllib.parse
 import urllib.request
-from collections import defaultdict
 from datetime import datetime, timezone
 
 USER = os.environ.get("USERNAME", "Samy-in")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 README = os.environ.get("README_PATH", "README.md")
-MAX_ROWS = 8          # repos shown in the table
-MAX_PR_DETAILS = 60   # PRs we fetch +/- line counts for
+MAX_PR_DETAILS = 100
+BLOCKED_REPOS = {"ed-donner/llm_engineering"}  # excluded from the showcase
 
 
 def api(url):
@@ -39,92 +37,100 @@ def search_prs():
     q = urllib.parse.quote(f"type:pr author:{USER} -user:{USER}")
     items, page = [], 1
     while page <= 5:
-        data = api(f"https://api.github.com/search/issues?q={q}&sort=created&order=desc&per_page=100&page={page}")
-        items += data.get("items", [])
-        if len(data.get("items", [])) < 100:
+        data = api(
+            f"https://api.github.com/search/issues?q={q}&sort=created&order=desc&per_page=100&page={page}"
+        )
+        batch = data.get("items", [])
+        items += batch
+        if len(batch) < 100:
             break
         page += 1
     return items
 
 
-def analyse(items):
-    repos = defaultdict(lambda: {"merged": 0, "open": 0, "closed": 0, "add": 0, "del": 0,
-                                 "latest": None, "stars": 0, "lang": None, "url": ""})
-    for n, it in enumerate(items):
+def collect(items):
+    prs, repo_meta = [], {}
+    for it in items[:MAX_PR_DETAILS]:
         full = it["repository_url"].split("/repos/")[1]
-        r = repos[full]
+        if full.lower() in BLOCKED_REPOS or full.lower().startswith(USER.lower() + "/"):
+            continue
         pr = it.get("pull_request", {})
         if pr.get("merged_at"):
-            r["merged"] += 1
-        elif it["state"] == "open":
-            r["open"] += 1
+            status = "merged"
+        elif it["state"] == "open" and not it.get("draft"):
+            status = "open"
         else:
-            r["closed"] += 1
-        if n < MAX_PR_DETAILS:
+            continue  # closed unmerged / drafts stay out of the showcase
+        if full not in repo_meta:
             try:
-                d = api(pr["url"])
-                r["add"] += d.get("additions", 0)
-                r["del"] += d.get("deletions", 0)
+                meta = api(f"https://api.github.com/repos/{full}")
+                repo_meta[full] = {
+                    "stars": meta.get("stargazers_count", 0),
+                    "url": meta.get("html_url", f"https://github.com/{full}"),
+                }
             except Exception:
-                pass
-        if r["latest"] is None:
-            r["latest"] = {"title": it["title"], "url": it["html_url"], "date": it["created_at"][:10]}
-    for full, r in repos.items():
-        try:
-            meta = api(f"https://api.github.com/repos/{full}")
-            r["stars"], r["lang"], r["url"] = meta.get("stargazers_count", 0), meta.get("language"), meta["html_url"]
-        except Exception:
-            r["url"] = f"https://github.com/{full}"
-    return repos
+                repo_meta[full] = {"stars": 0, "url": f"https://github.com/{full}"}
+        prs.append(
+            {
+                "repo": full,
+                "title": it["title"],
+                "url": it["html_url"],
+                "date": it["created_at"][:10],
+                "status": status,
+            }
+        )
+    return prs, repo_meta
 
 
-def render(repos, items):
-    merged = sum(r["merged"] for r in repos.values())
-    open_ = sum(r["open"] for r in repos.values())
-    added = sum(r["add"] for r in repos.values())
-    removed = sum(r["del"] for r in repos.values())
-    langs = sorted({r["lang"] for r in repos.values() if r["lang"]})
-    reach = sum(r["stars"] for r in repos.values())
+def render(prs, repo_meta):
     today = datetime.now(timezone.utc).strftime("%d %b %Y")
+    if not prs:
+        return '<p align="center"><sub>No open source pull requests yet. First one loading…</sub></p>'
 
-    if not items:
-        return "<p align=\"center\"><sub>No open source pull requests yet. First one loading…</sub></p>"
+    merged = sum(1 for p in prs if p["status"] == "merged")
+    open_ = sum(1 for p in prs if p["status"] == "open")
+    projects = len({p["repo"] for p in prs})
+    reach = sum(m["stars"] for m in repo_meta.values())
+    reach_s = f"{reach / 1000:.0f}k" if reach >= 10000 else f"{reach:,}"
+    prs.sort(key=lambda p: (p["status"] != "merged", -repo_meta[p["repo"]]["stars"], p["date"]))
 
     lines = [
-        f"<p align=\"center\"><b>{merged}</b> merged · <b>{open_}</b> in review · "
-        f"<b>{len(repos)}</b> projects · <b>+{added:,} / −{removed:,}</b> lines · "
-        f"<b>{reach:,}★</b> combined reach</p>",
+        f'<p align="center"><b>{merged}</b> merged · <b>{open_}</b> open · '
+        f'<b>{projects}</b> projects · <b>{reach_s}★</b> reach</p>',
         "",
-        "| Project | ★ | My PRs | Lines | Latest contribution |",
-        "|---|---:|---|---:|---|",
+        "| Project | Pull request | Status | Opened |",
+        "|---|---|:---:|---|",
     ]
-    ranked = sorted(repos.items(), key=lambda kv: (-kv[1]["merged"], -kv[1]["stars"]))[:MAX_ROWS]
-    for full, r in ranked:
-        badges = []
-        if r["merged"]:
-            badges.append(f"✅ {r['merged']} merged")
-        if r["open"]:
-            badges.append(f"🟡 {r['open']} open")
-        title = r["latest"]["title"].replace("|", "/")[:60]
+    for p in prs:
+        meta = repo_meta[p["repo"]]
+        title = " ".join(p["title"].replace("|", "/").split())
+        badge = "✅ Merged" if p["status"] == "merged" else "🟡 Open"
         lines.append(
-            f"| [{full}]({r['url']}) | {r['stars']:,} | {' · '.join(badges) or '—'} | "
-            f"+{r['add']:,} / −{r['del']:,} | [{title}]({r['latest']['url']}) <sub>{r['latest']['date']}</sub> |"
+            f"| [{p['repo']}]({meta['url']}) ★ {meta['stars']:,} | "
+            f"[{title}]({p['url']}) | {badge} | {p['date']} |"
         )
-    extra = f" · languages touched: {', '.join(langs)}" if langs else ""
-    lines += ["", f"<p align=\"center\"><sub>Auto-updated daily by a GitHub Action · last run {today}{extra}</sub></p>"]
+    lines += [
+        "",
+        f'<p align="center"><sub>Auto-updated daily by a GitHub Action · last run {today}</sub></p>',
+    ]
     return "\n".join(lines)
 
 
 def main():
     items = search_prs()
-    block = render(analyse(items), items)
+    block = render(*collect(items))
     text = open(README, encoding="utf-8").read()
-    new = re.sub(r"(<!--OSS:START-->)(.*?)(<!--OSS:END-->)", lambda m: f"{m.group(1)}\n{block}\n{m.group(3)}",
-                 text, flags=re.S)
+    new = re.sub(
+        r"(<!--OSS:START-->)(.*?)(<!--OSS:END-->)",
+        lambda m: f"{m.group(1)}\n{block}\n{m.group(3)}",
+        text,
+        flags=re.S,
+    )
     if new == text:
         print("README unchanged (markers missing or nothing new)")
-    open(README, "w", encoding="utf-8").write(new)
-    print(f"{len(items)} PRs processed")
+    else:
+        open(README, "w", encoding="utf-8", newline="\n").write(new)
+    print(f"{len(items)} PRs searched")
 
 
 if __name__ == "__main__":

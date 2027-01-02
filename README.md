@@ -62,20 +62,19 @@ B.Tech ECS at SAKEC, Mumbai.
 ### Open source contributions
 
 <!--OSS:START-->
-<p align="center"><b>2</b> merged · <b>5</b> in review · <b>9</b> projects · <b>+9,148 / −641</b> lines · <b>368,598★</b> combined reach</p>
+<p align="center"><b>2</b> merged · <b>5</b> open · <b>6</b> projects · <b>188k★</b> reach</p>
 
-| Project | ★ | My PRs | Lines | Latest contribution |
-|---|---:|---|---:|---|
-| [axios/axios](https://github.com/axios/axios) | 109,656 | ✅ 1 merged | +134 / −0 | [added example for improved network error handling (with Wrap](https://github.com/axios/axios/pull/7171) <sub>2025-10-22</sub> |
-| [pandas-dev/pandas](https://github.com/pandas-dev/pandas) | 51,085 | ✅ 1 merged | +2 / −1 | [DOC: fix unsubstituted %(klass)s in Series/Index.transpose d](https://github.com/pandas-dev/pandas/pull/73244) <sub>2026-12-26</sub> |
-| [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | 151,449 | — | +19 / −3 | [fix(core): guard empty callbacks list in BaseLLM.agenerate](https://github.com/langchain-ai/langchain/pull/42660) <sub>2026-12-26</sub> |
-| [knex/knex](https://github.com/knex/knex) | 20,323 | — | +1 / −1 | [fix(types): publish knex.d.mts](https://github.com/knex/knex/pull/6651) <sub>2026-12-26</sub> |
-| [redis/redis-py](https://github.com/redis/redis-py) | 13,692 | 🟡 1 open | +46 / −0 | [Export the remaining exceptions from redis.asyncio](https://github.com/redis/redis-py/pull/4851) <sub>2026-12-26</sub> |
-| [tweepy/tweepy](https://github.com/tweepy/tweepy) | 11,188 | 🟡 1 open | +7 / −1 | [Add community_id parameter to AsyncClient.create_tweet](https://github.com/tweepy/tweepy/pull/2250) <sub>2026-12-26</sub> |
-| [ed-donner/llm_engineering](https://github.com/ed-donner/llm_engineering) | 8,428 | — | +7,840 / −87 | [Add Batman Criminal Intelligence Summarizer](https://github.com/ed-donner/llm_engineering/pull/1129) <sub>2025-12-31</sub> |
-| [appandflow/react-native-safe-area-context](https://github.com/appandflow/react-native-safe-area-context) | 2,777 | 🟡 2 open | +114 / −9 | [fix(ios): include window controls in corner-adapted insets o](https://github.com/appandflow/react-native-safe-area-context/pull/825) <sub>2026-12-27</sub> |
+| Project | Pull request | Status | Opened |
+|---|---|:---:|---|
+| [axios/axios](https://github.com/axios/axios) ★ 109,654 | [added example for improved network error handling (with Wrapper/Middleware approach)](https://github.com/axios/axios/pull/7171) | ✅ Merged | 2025-10-22 |
+| [pandas-dev/pandas](https://github.com/pandas-dev/pandas) ★ 51,089 | [DOC: fix unsubstituted %(klass)s in Series/Index.transpose docstring](https://github.com/pandas-dev/pandas/pull/73244) | ✅ Merged | 2026-12-26 |
+| [redis/redis-py](https://github.com/redis/redis-py) ★ 13,692 | [Export the remaining exceptions from redis.asyncio](https://github.com/redis/redis-py/pull/4851) | 🟡 Open | 2026-12-26 |
+| [tweepy/tweepy](https://github.com/tweepy/tweepy) ★ 11,187 | [Add community_id parameter to AsyncClient.create_tweet](https://github.com/tweepy/tweepy/pull/2250) | 🟡 Open | 2026-12-26 |
+| [appandflow/react-native-safe-area-context](https://github.com/appandflow/react-native-safe-area-context) ★ 2,777 | [fix(jest): provide corner adapted insets from the jest mock](https://github.com/appandflow/react-native-safe-area-context/pull/824) | 🟡 Open | 2026-12-26 |
+| [appandflow/react-native-safe-area-context](https://github.com/appandflow/react-native-safe-area-context) ★ 2,777 | [fix(ios): include window controls in corner-adapted insets on iPadOS](https://github.com/appandflow/react-native-safe-area-context/pull/825) | 🟡 Open | 2026-12-27 |
+| [aad1tyaaaaa/Negotiara-main](https://github.com/aad1tyaaaaa/Negotiara-main) ★ 0 | [Fix mobile layout, silent load failures, and 30 dependency advisories](https://github.com/aad1tyaaaaa/Negotiara-main/pull/2) | 🟡 Open | 2026-12-17 |
 
-<p align="center"><sub>Auto-updated daily by a GitHub Action · last run 02 Jan 2027 · languages touched: JavaScript, Jupyter Notebook, Python, TypeScript</sub></p>
+<p align="center"><sub>Auto-updated daily by a GitHub Action · last run 02 Jan 2027</sub></p>
 <!--OSS:END-->
 
 
